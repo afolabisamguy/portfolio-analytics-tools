@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+output/*.html
+output/*.png
+.DS_Store
+*.log
